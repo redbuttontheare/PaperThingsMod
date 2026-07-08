@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pt",
+  "version": "1.0.0",
+  "name": "PaperThings",
+  "description": "PaperThings — базовий мод для Fabric.",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.paperthings.PaperThings"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
